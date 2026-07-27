@@ -1,0 +1,21 @@
+#include<stdio.h>
+void main(){
+    char pro_nam[10];
+    float price;
+    float dis;
+    int stock;
+    printf("enter product name:");
+    scanf("%s",&pro_nam);
+    printf("enter price:");
+    scanf("%f",&price);
+    printf("enter discount:");
+    scanf("%f",&dis);
+    printf("enter stock:");
+    scanf("%d",&stock);
+    printf("----------PRODUCT DETAILS----------\n");
+    printf("product : %s\n",pro_nam);
+    printf("price   : $%.2f\n",price);
+    printf("disount : %.2f%%\n",dis);
+    printf("stock   : %d",stock);
+    
+}
